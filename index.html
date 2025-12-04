@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunaesthetics - Shop</title>
+
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f7f7f7; }
+        header { background: black; color: white; padding: 20px; text-align: center; }
+        .product { background: white; margin: 20px; padding: 20px; border-radius: 8px; }
+        form input, form select { 
+            width: 100%; padding: 10px; 
+            margin: 8px 0; border-radius: 5px; border: 1px solid #ccc; 
+        }
+        button { 
+            background: black; color: white; 
+            padding: 12px; border: none; border-radius: 5px; 
+            cursor: pointer; width: 100%; font-size: 16px;
+        }
+        button:hover { opacity: 0.8; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sunaesthetics</h1>
+    <p>Women's Outfits - Cash on Delivery</p>
+</header>
+
+<div class="product">
+    <h2>Sample Product</h2>
+    <p>Product description will go here. We will add 10–20 products later.</p>
+
+    <!-- IMPORTANT: Change the email below to receive orders -->
+    <form action="https://formsubmit.co/YOUR-EMAIL-HERE" method="POST">
+        
+        <input type="hidden" name="_subject" value="New Order from Sunaesthetics">
+        <input type="hidden" name="_captcha" value="false">
+
+        <label>Name</label>
+        <input type="text" name="name" required />
+
+        <label>Phone Number</label>
+        <input type="text" name="phone" required />
+
+        <label>Address</label>
+        <input type="text" name="address" required />
+
+        <label>Pincode</label>
+        <input type="text" name="pincode" required />
+
+        <label>Shirt Size</label>
+        <select name="shirt_size">
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select>
+
+        <label>Pant Size</label>
+        <select name="pant_size">
+            <option>28</option>
+            <option>30</option>
+            <option>32</option>
+            <option>34</option>
+            <option>36</option>
+        </select>
+
+        <button type="submit">Place COD Order</button>
+    </form>
+</div>
+
+<footer style="text-align:center;padding:20px;color:#555;">
+    © 2025 Sunaesthetics
+</footer>
+
+</body>
+</html>
